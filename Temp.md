@@ -73,5 +73,7 @@ You can create an inline link by wrapping link text in brackets [ ], and then wr
 
 This site was built using [GitHub Pages](https://pages.github.com/).
 
+![This is an image](https://myoctocat.com/assets/images/base-octocat.svg)
 
 
+[TOP](https://github.com/jasdheer/123/wiki/Temp/_edit#temp-page)
