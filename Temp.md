@@ -1,0 +1,40 @@
+# Temp Page
+Task 2 What does the base said?
+
+base64 decoding using python2
+
+
+```
+~:$python
+Python 2.7.17 (default, Feb 27 2021, 15:10:58) 
+[GCC 7.5.0] on linux2
+Type "help", "copyright", "credits" or "license" for more information.
+>>> a='VEhNe2p1NTdfZDNjMGQzXzdoM19iNDUzfQ=='
+>>> a.decode('base64')
+'THM{ju57_d3c0d3_7h3_b453}'
+```
+```java
+BufferedWriter out = null;
+try {
+	out = new BufferedWriter(new FileWriter(”filename”, true));
+	out.write(”aString”);
+} catch (IOException e) {
+	// error processing code
+} finally {
+	if (out != null) {
+		out.close();
+	}
+}
+```
+
+using [`basecracker.py`](https://raw.githubusercontent.com/skyf0l/BaseCracker/master/basecracker.py)
+ from https://github.com/skyf0l/BaseCracker
+
+```
+Downloads:$./basecracker.py VEhNe2p1NTdfZDNjMGQzXzdoM19iNDUzfQ==
+Cipher: VEhNe2p1NTdfZDNjMGQzXzdoM19iNDUzfQ==
+Apply base64: THM{ju57_d3c0d3_7h3_b453}
+
+Decode order: base64
+Plaintext: THM{ju57_d3c0d3_7h3_b453}
+```
