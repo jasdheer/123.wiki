@@ -122,4 +122,25 @@ You can add emoji to your writing by typing :EMOJICODE:.
 For a full list of available emoji and codes, check out the [Emoji-Cheat-Sheet](https://github.com/ikatyang/emoji-cheat-sheet/blob/master/README.md).
 
 
+***
+<!-- This content will not appear in the rendered Markdown -->
+
+***
+
+Ignoring Markdown formatting
+
+You can tell GitHub to ignore (or escape) Markdown formatting by using \ before the Markdown character.
+
+Let's rename \*our-new-project\* to \*our-old-project\*.
+
+***
+
+
+
 [TOP](https://github.com/jasdheer/123/wiki/Temp/_edit#temp-page)
+
+
+
+
+
+
