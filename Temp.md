@@ -38,3 +38,29 @@ Apply base64: THM{ju57_d3c0d3_7h3_b453}
 Decode order: base64
 Plaintext: THM{ju57_d3c0d3_7h3_b453}
 ```
+
+````
+```
+Look! You can see my backticks.
+```
+````
+
+| Left-aligned | Center-aligned | Right-aligned |
+| :---         |     :---:      |          ---: |
+| git status   | git status     | git status    |
+| git diff     | git diff       | git diff      |
+
+
+<details><summary>CLICK ME</summary>
+<p>
+#### We can hide anything, even code!
+
+    ```ruby
+      puts "Hello World"
+    ```
+</p>
+</details>
+
+# The largest heading
+## The second largest heading
+###### The smallest heading
