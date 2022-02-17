@@ -1,0 +1,64 @@
+
+=Task 1  Author note=
+: No Answer needed
+
+=Task 2  What does the base said?=
+* base64 decoding using python2
+<pre>
+~:$python
+Python 2.7.17 (default, Feb 27 2021, 15:10:58) 
+[GCC 7.5.0] on linux2
+Type "help", "copyright", "credits" or "license" for more information.
+>>> a='VEhNe2p1NTdfZDNjMGQzXzdoM19iNDUzfQ=='
+>>> a.decode('base64')
+'THM{ju57_d3c0d3_7h3_b453}'
+</pre>
+
+* using basecracker.py from https://github.com/skyf0l/BaseCracker
+<pre>
+Downloads:$./basecracker.py VEhNe2p1NTdfZDNjMGQzXzdoM19iNDUzfQ==
+Cipher: VEhNe2p1NTdfZDNjMGQzXzdoM19iNDUzfQ==
+
+Apply base64: THM{ju57_d3c0d3_7h3_b453}
+
+Decode order: base64
+Plaintext: THM{ju57_d3c0d3_7h3_b453}
+</pre>
+
+=Task 3  Meta meta=
+
+=Task 4  Mon, are we going to be okay?=
+
+=Task 5  Erm......Magick=
+
+=Task 6  QRrrrr=
+
+=Task 7  Reverse it or read it?=
+
+=Task 8  Another decoding stuff=
+
+=Task 9  Left or right=
+
+=Task 10  Make a comment=
+
+=Task 11  Can you fix it?=
+
+=Task 12  Read it=
+
+=Task 13  Spin my head=
+
+=Task 14  An exclusive!=
+
+=Task 15  Binary walk=
+
+=Task 16  Darkness=
+
+=Task 17  A sounding QR=
+
+=Task 18  Dig up the past=
+
+=Task 19  Uncrackable!=
+
+=Task 20  Small bases=
+
+=Task 21  Read the packet=
